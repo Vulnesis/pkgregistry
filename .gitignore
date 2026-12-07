@@ -6,5 +6,5 @@
 
 # Vulnesis local tooling cache (machine-specific)
 .vulnetix/
-!.vulnetix/workflow.yaml
-!.vulnetix/workflow.yaml
+.vulnesis/*
+!.vulnesis/workflow.yaml
