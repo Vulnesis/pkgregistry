@@ -5,6 +5,5 @@
 /dist/
 
 # Vulnesis local tooling cache (machine-specific)
-.vulnetix/
 .vulnesis/*
 !.vulnesis/workflow.yaml
